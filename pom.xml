@@ -18,7 +18,7 @@
 		<solr.version>6.6.5</solr.version>
 		<solr.version>8.5.2</solr.version>
 		-->
-		<solr.version>9.10.1</solr.version>
+		<solr.version>9.11.0</solr.version>
 	</properties>
 
 	<dependencies>
